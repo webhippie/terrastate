@@ -1,5 +1,30 @@
 # Changelog
 
+## [2.13.0](https://github.com/webhippie/terrastate/compare/v2.12.0...v2.13.0) (2026-12-07)
+
+* automated release update [skip ci] ([68a4714](https://github.com/webhippie/terrastate/commit/68a4714bec917af2098fedba20b3b12ef20453ef))
+* automated release update [skip ci] ([b1b70b0](https://github.com/webhippie/terrastate/commit/b1b70b04adbfaa7f97866ab169d9577e47064e2f))
+
+### Bugfixes
+
+* **deps:** update alpine:3.25 docker digest to 6944791 ([#396](https://github.com/webhippie/terrastate/issues/396)) ([f5783bb](https://github.com/webhippie/terrastate/commit/f5783bb8874d3fd897dcde65f02b4b91cba2c7b7))
+
+### Dependencies
+
+* **minor:** update alpine docker tag to v3.25 ([#394](https://github.com/webhippie/terrastate/issues/394)) ([761f2b9](https://github.com/webhippie/terrastate/commit/761f2b937afdba1af285235951d97468a945f811))
+* **mise:** update dependency cosign to v3.1.5 ([#387](https://github.com/webhippie/terrastate/issues/387)) ([7a9c9c6](https://github.com/webhippie/terrastate/commit/7a9c9c62e68f14cbd5740867d7003bb19519fd86))
+* **mise:** update dependency cosign to v3.1.6 ([#388](https://github.com/webhippie/terrastate/issues/388)) ([6d58af2](https://github.com/webhippie/terrastate/commit/6d58af20a4b5ba29fa2387ef0aa3617f74565853))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.0 ([#390](https://github.com/webhippie/terrastate/issues/390)) ([7447064](https://github.com/webhippie/terrastate/commit/744706490d9a183b11237fc1e61cbe1e6c75cf8c))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.2 ([#397](https://github.com/webhippie/terrastate/issues/397)) ([a1d138b](https://github.com/webhippie/terrastate/commit/a1d138b3bd7c8dbfbd6b03fd61ce4cf09fba746c))
+* **mise:** update dependency goreleaser to v2.20.4 ([#395](https://github.com/webhippie/terrastate/issues/395)) ([2b0f186](https://github.com/webhippie/terrastate/commit/2b0f186d20c55608d8c9cde61e0583612d5454eb))
+* **mise:** update dependency goreleaser to v2.20.5 ([#399](https://github.com/webhippie/terrastate/issues/399)) ([69c3ab3](https://github.com/webhippie/terrastate/commit/69c3ab3d373f304ae179d46b7102d5a39ceaa60c))
+* **mise:** update dependency hugo to v0.171.0 ([#391](https://github.com/webhippie/terrastate/issues/391)) ([ac274eb](https://github.com/webhippie/terrastate/commit/ac274eb451a24e8b34a950e2421c3717b06ff7b3))
+* **mise:** update dependency hugo to v0.171.1 ([#398](https://github.com/webhippie/terrastate/issues/398)) ([366872f](https://github.com/webhippie/terrastate/commit/366872fabe99a1b19c0df9ad0bddbe182c12981c))
+* **mise:** update dependency hugo to v0.171.2 ([#400](https://github.com/webhippie/terrastate/issues/400)) ([fbca35c](https://github.com/webhippie/terrastate/commit/fbca35c9cf3cd9f3aedf05c27d3aa76aba4abbc9))
+* **mise:** update dependency prek to v0.5.12 ([#389](https://github.com/webhippie/terrastate/issues/389)) ([dab0d73](https://github.com/webhippie/terrastate/commit/dab0d73b87814ed7c75690cb73dd106ddd6b7b5d))
+* **mise:** update dependency prek to v0.6.0 ([#392](https://github.com/webhippie/terrastate/issues/392)) ([3108da4](https://github.com/webhippie/terrastate/commit/3108da43ed9c8dd65925f24c1ee46847bb01dadb))
+* **mise:** update dependency task to v3.55.0 ([#393](https://github.com/webhippie/terrastate/issues/393)) ([8446a73](https://github.com/webhippie/terrastate/commit/8446a73cb96b422f27a56cca4e6c9aaacfa9ae80))
+
 ## [2.12.0](https://github.com/webhippie/terrastate/compare/v2.11.4...v2.12.0) (2026-11-23)
 
 * automated release update [skip ci] ([935f9e6](https://github.com/webhippie/terrastate/commit/935f9e6aeea826e0b7546558861ac00e346c6f1d))
