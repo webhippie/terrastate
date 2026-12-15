@@ -1,5 +1,27 @@
 # Changelog
 
+## [2.13.1](https://github.com/webhippie/terrastate/compare/v2.13.0...v2.13.1) (2026-12-15)
+
+* automated release update [skip ci] ([15f2f81](https://github.com/webhippie/terrastate/commit/15f2f816d24754d22e4275ee15ac8bbaea2a6b0c))
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5-alpine docker digest to 116c17d ([#409](https://github.com/webhippie/terrastate/issues/409)) ([b98b614](https://github.com/webhippie/terrastate/commit/b98b614c429840cc3a15fa4f307ee9f476e9276e))
+
+### Dependencies
+
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.3 ([#407](https://github.com/webhippie/terrastate/issues/407)) ([909f5fc](https://github.com/webhippie/terrastate/commit/909f5fc8de5d02c754b9d16908f501bf0368d36e))
+* **mise:** update dependency github:sass/dart-sass to v1.109.0 ([#404](https://github.com/webhippie/terrastate/issues/404)) ([0242c50](https://github.com/webhippie/terrastate/commit/0242c506e7308fa86bc6cdb2c26c219f864dd343))
+* **mise:** update dependency go to v1.27.5 ([#402](https://github.com/webhippie/terrastate/issues/402)) ([3af106c](https://github.com/webhippie/terrastate/commit/3af106ccd2f5925fd66985708030ca5706a49390))
+* **mise:** update dependency golangci-lint to v2.16.0 ([#406](https://github.com/webhippie/terrastate/issues/406)) ([a5a086d](https://github.com/webhippie/terrastate/commit/a5a086d1ccad5192bf742f46c8c62c18261b314b))
+* **mise:** update dependency goreleaser to v2.20.6 ([#408](https://github.com/webhippie/terrastate/issues/408)) ([c1a5c97](https://github.com/webhippie/terrastate/commit/c1a5c972f467798e2eefd99b59ea627bec777850))
+* **mise:** update dependency hugo to v0.172.0 ([#405](https://github.com/webhippie/terrastate/issues/405)) ([314f92b](https://github.com/webhippie/terrastate/commit/314f92bb8eeffdb3d53d1318ef4afc7f0a8b910e))
+* **mise:** update dependency hugo to v0.172.1 ([#410](https://github.com/webhippie/terrastate/issues/410)) ([2c8e283](https://github.com/webhippie/terrastate/commit/2c8e283028ba22565ef14e34fc239f58cc1d47dd))
+* **mise:** update dependency hugo to v0.172.2 ([#411](https://github.com/webhippie/terrastate/issues/411)) ([7c9bf61](https://github.com/webhippie/terrastate/commit/7c9bf61bb5b11b881a36e26a753eed9a5669f9ad))
+* **mise:** update dependency hugo to v0.172.3 ([#412](https://github.com/webhippie/terrastate/issues/412)) ([3cba833](https://github.com/webhippie/terrastate/commit/3cba8332afbaa71056d2a17eb5fd0d4dc8ea236c))
+* **mise:** update dependency prek to v0.6.1 ([8d59c55](https://github.com/webhippie/terrastate/commit/8d59c55e3750e8b38098ee45181f1a683f5b24b9))
+* **patch:** update golang docker tag to v1.27.5 ([#403](https://github.com/webhippie/terrastate/issues/403)) ([a79a480](https://github.com/webhippie/terrastate/commit/a79a480a70f11602fffd080afda36e9cccd63b86))
+
 ## [2.13.0](https://github.com/webhippie/terrastate/compare/v2.12.0...v2.13.0) (2026-12-07)
 
 * automated release update [skip ci] ([68a4714](https://github.com/webhippie/terrastate/commit/68a4714bec917af2098fedba20b3b12ef20453ef))
