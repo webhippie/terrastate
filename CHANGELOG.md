@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.13.2](https://github.com/webhippie/terrastate/compare/v2.13.1...v2.13.2) (2026-12-21)
+
+* automated release update [skip ci] ([a4f9986](https://github.com/webhippie/terrastate/commit/a4f998639057c39812e36bc92bf9f411497d1d5b))
+
+### Bugfixes
+
+* **deps:** update docker digests ([#414](https://github.com/webhippie/terrastate/issues/414)) ([361ab1f](https://github.com/webhippie/terrastate/commit/361ab1fc904ebc7c16daef2f4941652273d09571))
+* **deps:** update docker digests ([#415](https://github.com/webhippie/terrastate/issues/415)) ([2a0964d](https://github.com/webhippie/terrastate/commit/2a0964d4dcfdd519438387b516e9426494d95479))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#417](https://github.com/webhippie/terrastate/issues/417)) ([a7c97fd](https://github.com/webhippie/terrastate/commit/a7c97fda2dcad0af464009cf7b37282ec9be2ff1))
+
+### Dependencies
+
+* **mise:** update dependency cosign to v3.1.7 ([#418](https://github.com/webhippie/terrastate/issues/418)) ([61bfe14](https://github.com/webhippie/terrastate/commit/61bfe14e3cba6b3e14e4882b63f9ba039d8ea233))
+* **mise:** update dependency github:sass/dart-sass to v2 ([#416](https://github.com/webhippie/terrastate/issues/416)) ([68ff44a](https://github.com/webhippie/terrastate/commit/68ff44adfa662118510351318cb27bac9027cf95))
+* **mise:** update dependency github:sass/dart-sass to v2.2.0 ([#420](https://github.com/webhippie/terrastate/issues/420)) ([37619b8](https://github.com/webhippie/terrastate/commit/37619b88a3b3054ad476c4c70f380860ec736c9e))
+* **mise:** update dependency hugo to v0.172.4 ([#419](https://github.com/webhippie/terrastate/issues/419)) ([63031c9](https://github.com/webhippie/terrastate/commit/63031c95e90dfe9e4380d958d3fb1f621df4cc67))
+* **mise:** update dependency prek to v0.6.2 ([#421](https://github.com/webhippie/terrastate/issues/421)) ([63f0d19](https://github.com/webhippie/terrastate/commit/63f0d19b596b3b3a471e13d63eeabde533e04ac2))
+
 ## [2.13.1](https://github.com/webhippie/terrastate/compare/v2.13.0...v2.13.1) (2026-12-15)
 
 * automated release update [skip ci] ([15f2f81](https://github.com/webhippie/terrastate/commit/15f2f816d24754d22e4275ee15ac8bbaea2a6b0c))
